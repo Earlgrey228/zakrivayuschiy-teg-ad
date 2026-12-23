@@ -4,8 +4,6 @@
 
 [Репозиторий проекта](https://github.com/Earlgrey228/zakrivayuschiy-teg-ad) · [Макет в Figma](https://clck.ru/3MwWTW)
 
-[Репозиторий «Оно тебе надо»](https://github.com/Earlgrey228/ono-tebe-nado)
-
 ## Как посмотреть
 
 Откройте [index.html](./index.html) в браузере. Сборка, установка зависимостей и подключение к интернету не нужны.
